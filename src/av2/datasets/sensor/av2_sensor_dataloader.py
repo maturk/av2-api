@@ -456,7 +456,7 @@ class AV2SensorDataLoader:
 
         u = np.round(uv[:, 0][is_valid_points]).astype(np.int32)
         v = np.round(uv[:, 1][is_valid_points]).astype(np.int32)
-        z = points_cam[:, 2][is_valid_points]
+        z = points_cam[:, 2][is_valid_points].astype(np.float32)
 
         depth_map: NDArrayFloat = np.zeros((height_px, width_px), dtype=np.float32)
 
